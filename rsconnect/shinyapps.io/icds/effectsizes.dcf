@@ -1,0 +1,10 @@
+name: effectsizes
+title:
+username:
+account: icds
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 919648
+bundleId: 2789134
+url: https://icds.shinyapps.io/effectsizes/
+when: 1581350576.03507
