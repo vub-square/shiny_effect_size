@@ -48,7 +48,7 @@ ui <- fluidPage(
 			),			
 			#tags$a(href="manual.pdf", "open introduction in new window", target="new"),
 			h5("Susanne Blotwijk: effect size calculation"),
-			h6("https://www.icds.be  (Wilfried Cools: shiny suit)"),
+			h6("https://square.research.vub.be/  (Wilfried Cools: shiny suit)"),
 			width=4
 		),
 
